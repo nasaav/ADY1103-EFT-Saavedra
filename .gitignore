@@ -1,0 +1,14 @@
+*.pem
+*.key
+.env
+.env.*
+.aws/
+credentials
+*.log
+*.tar.gz
+__pycache__/
+*.pyc
+.venv/
+venv/
+Thumbs.db
+.DS_Store
