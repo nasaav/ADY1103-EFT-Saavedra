@@ -6,7 +6,7 @@
 
 ## Declaración de uso de inteligencia artificial
 
-Se utilizó ChatGPT (OpenAI) para orientación técnica, apoyo en consultas y configuración, organización de evidencias, redacción del informe y preparación de la defensa. Prompts representativos: «el informe de justificación, despues armamos la estructura para github», «que más nos falta para terminar mi examen» y «si por favor» (continuación de la solicitud de elaborar el README) y «hazme el readme con las evidencias». Los resultados de laboratorio corresponden a la implementación realizada por la estudiante.
+Se utilizó ChatGPT (OpenAI) para orientación técnica, apoyo en consultas y configuración, organización de evidencias, mejora en redacción del informe y preparación de la defensa. 
 
 ## 1. Introducción
 
